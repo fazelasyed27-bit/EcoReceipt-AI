@@ -1,0 +1,56 @@
+[
+    {
+        "date": "10-12-2026 10:53 PM",
+        "spending": 367.0,
+        "carbon": 1.0499999999999998,
+        "waste": 36.0,
+        "green_score": 38.8,
+        "products": [
+            {
+                "Product": "Bread",
+                "Quantity": 1,
+                "Unit Price": 35.0,
+                "Total Price": 35.0,
+                "Carbon Impact": 0.2,
+                "Packaging Waste": 8,
+                "Eco_Alternative": "Fresh Local Bakery Bread"
+            },
+            {
+                "Product": "Milk Packet",
+                "Quantity": 1,
+                "Unit Price": 52.0,
+                "Total Price": 52.0,
+                "Carbon Impact": 0.2,
+                "Packaging Waste": 5,
+                "Eco_Alternative": "Reusable Milk Container"
+            },
+            {
+                "Product": "Eggs",
+                "Quantity": 1,
+                "Unit Price": 72.0,
+                "Total Price": 72.0,
+                "Carbon Impact": 0.3,
+                "Packaging Waste": 3,
+                "Eco_Alternative": "Reusable Egg Container"
+            },
+            {
+                "Product": "Tomatoes",
+                "Quantity": 1,
+                "Unit Price": 28.0,
+                "Total Price": 28.0,
+                "Carbon Impact": 0.1,
+                "Packaging Waste": 5,
+                "Eco_Alternative": "Locally Grown Tomatoes"
+            },
+            {
+                "Product": "Cooking Oil",
+                "Quantity": 1,
+                "Unit Price": 180.0,
+                "Total Price": 180.0,
+                "Carbon Impact": 0.25,
+                "Packaging Waste": 15,
+                "Eco_Alternative": "Refillable Cooking Oil"
+            }
+        ]
+    }
+]
